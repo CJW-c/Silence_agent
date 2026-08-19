@@ -2,7 +2,9 @@ import json
 
 TOOLS = {}
 
-
+"""
+工具注册
+"""
 def register(schema: dict, func):
     """schema 是 OpenAI tools 格式的函数定义，func 是本地实现。"""
     TOOLS[schema["function"]["name"]] = {"schema": schema, "func": func}

@@ -7,8 +7,8 @@
 """
 
 from core.tools.builtin.current_time import SCHEMA as TIME_SCHEMA, get_current_time
-from core.tools.builtin.weather import SCHEMA as WEATHER_SCHEMA, get_weater
+from core.tools.builtin.weather import SCHEMA as WEATHER_SCHEMA, get_weather
 from core.tools.registry import register
 
 register(TIME_SCHEMA, get_current_time)
-register(WEATHER_SCHEMA, get_weater)
+register(WEATHER_SCHEMA, get_weather)
