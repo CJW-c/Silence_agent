@@ -9,6 +9,8 @@
 from core.tools.builtin.current_time import SCHEMA as TIME_SCHEMA, get_current_time
 from core.tools.builtin.weather import SCHEMA as WEATHER_SCHEMA, get_weather
 from core.tools.registry import register
+from core.tools.builtin.save_memory import SCHEMA as SAVE_MEMORY, save_memory
 
 register(TIME_SCHEMA, get_current_time)
 register(WEATHER_SCHEMA, get_weather)
+register(SAVE_MEMORY, save_memory)
